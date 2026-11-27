@@ -64,15 +64,6 @@ flowchart TD
 
 ---
 
-## Learning Outcomes
-
-- Design VPCs with correct subnet, route table, and NAT Gateway configurations
-- Build highly available architectures across multiple Availability Zones
-- Configure ALB listener rules and target group health checks
-- Implement Auto Scaling with target tracking and step scaling policies
-- Secure applications with WAF, Security Groups, and private subnets
-- Use Systems Manager Session Manager as a bastion-free access alternative
-
 ---
 
 ## Repository Structure
@@ -98,8 +89,7 @@ flowchart TD
 
 - AWS Account with an IAM Admin user (MFA enabled, never use Root for labs)
 - **Pulumi CLI** (`v3+`) and **Node.js** (`v18+`) installed
-- AWS Zero-Spend or `$10/month` Budget alarm enabled
-- Optional: A registered domain in Route 53
+- AWS Zero-Spend
 
 ---
 
@@ -155,18 +145,3 @@ Full test procedures are documented in Section 5 of [`IMPLEMENTATION_PLAN.md`](.
 - **CloudFront Caching:** Verify `X-Cache: Hit from cloudfront` on static assets.
 
 ---
-
-## Cost Estimation & Cleanup
-
-- **Estimated Lab Session Cost (2–3 hours):** `~$1.50 – $3.00` (main drivers: NAT Gateway `~$0.045/hr`, RDS Multi-AZ instance hours, ALB `~$0.0225/hr`, WAF Web ACL).
-- **Important:** Do NOT leave NAT Gateways, ALB, WAF, or RDS Multi-AZ running overnight. Follow the **Strict Teardown Order** in Section 8 of [`IMPLEMENTATION_PLAN.md`](./IMPLEMENTATION_PLAN.md) immediately after capturing screenshots/demo video.
-
----
-
-## Graduation Deliverables Checklist
-
-- [ ] Architecture diagram created with draw.io / Lucidchart and saved at `./architecture/architecture-diagram.png`
-- [ ] Complete source/IaC files and screenshots committed to public GitHub repository
-- [ ] Verification drills passed (SSM, ASG scale-out, RDS failover, WAF 403, CloudFront Cache Hit)
-- [ ] Optional: Live URL or 3–5 minute demo walkthrough video recorded
-- [ ] All paid AWS resources torn down cleanly and verified in Cost Explorer / Resource Explorer
