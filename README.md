@@ -14,8 +14,6 @@
 - [Prerequisites](#prerequisites)
 - [Deployment Overview](#deployment-overview)
 - [Testing & Validation Summary](#testing--validation-summary)
-- [Cost Estimation & Cleanup](#cost-estimation--cleanup)
-- [Graduation Deliverables Checklist](#graduation-deliverables-checklist)
 
 ---
 
