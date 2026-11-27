@@ -1,0 +1,11 @@
+name: p01-scalable-web-app-alb-asg
+description: Scalable Web Application with ALB, Auto Scaling, RDS Multi-AZ, WAF, CloudFront, Route 53, and CloudWatch (AWS SAA-C03 Project 01)
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+main: index.ts
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript

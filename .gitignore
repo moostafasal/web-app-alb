@@ -1,0 +1,32 @@
+# Credentials, secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
+*.key
+.aws/
+credentials
+config.local
+
+# Pulumi local state & secrets
+.pulumi/
+iac/.pulumi/
+*.pulumi.state
+
+# Node.js
+node_modules/
+iac/node_modules/
+dist/
+iac/bin/
+build/
+npm-debug.log*
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

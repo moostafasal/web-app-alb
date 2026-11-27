@@ -1,0 +1,19 @@
+{
+  "name": "p01-scalable-web-app-alb-asg",
+  "version": "1.0.0",
+  "description": "Pulumi TypeScript IaC for AWS SAA-C03 Project 01: Scalable Web Application with ALB, ASG, RDS Multi-AZ, WAF, CloudFront, Route 53, and CloudWatch",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^6.70.0",
+    "@pulumi/pulumi": "^3.150.0",
+    "@pulumi/random": "^4.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
